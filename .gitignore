@@ -1,0 +1,27 @@
+# Generated artifacts (large; rebuildable from training data).
+pocs/artifacts/
+pocs/ckpts/
+pocs/results/
+*.npz
+*.npy
+*.bin
+
+# Logs.
+pocs/*.log
+*.log
+
+# Python.
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS.
+.DS_Store
+Thumbs.db
+
+# IDE.
+.vscode/
+.idea/
+*.swp
